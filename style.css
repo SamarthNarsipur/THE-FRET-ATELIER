@@ -1,3 +1,38 @@
 :root {
-    --bg-deep: #211811; 
+    --bg-deep: #211811;
+    --leather-dark: #35251B;
+    --walnut: #503622;
+    --parchment: #D6C19A;
+    --parchmemt-light: #E2D1B0;
+    --gold: #B18A4A;
+    --gold-bright: #CFA866;
+    --ink: #291C13;
+    --ink-muted: #4A3525;
+    --crimson-seal: #7A281D;
+    
+    --font-display: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+    --font-heading: 'Georgia', 'Times New Roman', serif;
+    --font-body: 'Georgia', 'Times New Roman', serif;
 }
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-deep);
+    background-image:
+      radial-gradient(rgba(177, 138, 74, 0.04) 1px, transparent 0),
+      radial-gradient(rgba(0, 0, 0, 0.35) 1px, transparent 0);
+      background-size: 24px 24px, 13px 13px;
+      background-position: 0 0, 6px 6px;
+      color: var(--parchment);
+      font-family: var(--font-body);
+      font-size: 17px;
+      line-height: 1.55;
+      padding: 24px 16px;
+
+}
+
