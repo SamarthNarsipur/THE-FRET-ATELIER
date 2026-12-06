@@ -85,4 +85,45 @@
                         </div>
                     </section>
 
-                    
+                    <section class="library-folio" aria-label="Chord Library">
+                        <div class="library-header">
+                            <h2>Index of Twenty Essential Chords</h2>
+                            <p class="library-hint">Select a plate below to bestow the wisdom</p>
+                        </div>
+
+                        <div class="controls-bar">
+                            <div class="search-box">
+                                <label for="chord-search" class="sr-only">Search Chords</label>
+                                <input type="text" id="chord-search" placeholder="Search by chord name or note (eg G7 or Em)" autocomplete="off">
+                            </div>
+
+                            <div class="filter-tabs" role="tablist" aria-label="Chord Categories">
+                                <button class="filter-btn-active" data-category="All" type="button">All (20)</button>
+                                <button class="filter-btn" data-category="Major" type="button">Major</button>
+                                <button class="filter-btn" data-category="Minor" type="button">Minor</button>
+                                <button class="filter-btn" data-category="Seventh" type="button">Seventh</button>
+                                <button class="filter-btn" data-category="Other" type="button">Other</button>
+                            </div>
+                        </div>
+
+
+                        <div id="chord-grid" class="chord-grid"></div>
+                        <p id="empty-state" class="empty-state hidden">No Chord Plates match your search. Try again buddy pls.</p>
+                    </section>
+                </main>
+
+                <footer class="site-footer">
+                    <div class="engraved-rule">
+                        <span>&#9835;</span>
+                    </div>
+                    <p class="footer-motto">Crafted for the love of music (by a very cool person).</p>
+                    <p class="footer-colophon">The Fret Atelier &mdash; Est.1926.</p>
+                </footer>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
+
+
