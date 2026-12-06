@@ -3,7 +3,7 @@
     --leather-dark: #35251B;
     --walnut: #503622;
     --parchment: #D6C19A;
-    --parchmemt-light: #E2D1B0;
+    --parchment-light: #E2D1B0;
     --gold: #B18A4A;
     --gold-bright: #CFA866;
     --ink: #291C13;
@@ -45,7 +45,7 @@ body {
 }
 
 .ledger-outer {
-    max-width: 112px;
+    max-width: 1120px;
     margin: 0 auto;
     background-color: var(--leather-dark);
     border: 3px solid var(--gold);
@@ -115,7 +115,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    margin: 18px auto0;
+    margin: 18px auto 0;
     max-width: 480px;
     color: var(--gold);
 }
@@ -158,12 +158,12 @@ body {
     font-size: 1.5rem;
     font-weight: 700;
     color: var(--ink);
-    margin-bottom: (8px);
+    margin-bottom: 8px;
 }
 
 .fretboard-folio {
     background-color: var(--parchment);
-    color: var(ink);
+    color: var(--ink);
     border: 2px solid var(--gold);
     box-shadow: inset 0 0 35px rgba(80, 54, 34, 0.4), 0 8px 22px rgba(0,0,0,0.55);
     padding: 24px;
