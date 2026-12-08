@@ -235,3 +235,66 @@ body {
     background-color: var(--ink);
     color: var(--gold-bright);
 }
+
+.fretboard-scroll-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    padding-bottom: 8px;
+}
+
+.guitar-fretboard {
+    min-width: 820px;
+    background-color: #2C1A10;
+    background-image: repeating-linear-gradient(
+        90deg,
+        rgba(20, 10, 5, 0.25) 0px,
+        rgba(20, 10, 5, 0.25) 14px,
+        rgba(72, 42, 24, 0.2) 14px,
+        rgba(72, 42, 24, 0.2) 32px
+    );
+    
+    border: 3px solid var(--walnut);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.55), inset 0 0 20px rgba(0, 0, 0, 0.7);
+    padding: 16px 18px 14px 14px;
+    position: relative;
+    user-select: none;
+}
+
+.fret-numbers-row {
+    display: grid;
+    grid-template-columns: 74px repeat(12, 1fr);
+    margin-bottom: 8px;
+    color: var(--parchment);
+    font-family: var(--font-display);
+    font-size: 0.82rem;
+    text-align: center;
+}
+
+.fret-num-cell.inlay-num {
+    color: var(--gold-bright);
+    font-weight: 700;
+}
+
+.neck-body {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border-top: 2px solid #1A0F09;
+    border-bottom: 2px solid #1A0F09;
+}
+
+.inlays-layer {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 74px;
+    right: 0;
+    display:grid;
+    grid-template-columns: repeat (12, 1fr);
+    pointer-events: none;
+    z-index : 1;
+}
+
+.inlay-slot {
+    position: relative 
+}
