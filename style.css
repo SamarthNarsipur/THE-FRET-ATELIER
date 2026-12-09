@@ -296,5 +296,198 @@ body {
 }
 
 .inlay-slot {
-    position: relative 
+    position: relative;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: center;
+    gap: 54px;
 }
+
+.pearl-dot {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #F2E6CE, #C5B089);
+    border: 1px solid #6E5636;
+    opacity: 0.72;
+}
+
+.string-row {
+    display: grid;
+    grid-template-columns: 74px repeat(12, 1fr);
+    height: 36px;
+    position: relative;
+    z-index:2;
+}
+
+.nut-area {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px 0 6px;
+    background-color: #1D120B;
+    border-right: 7px solid #E5D4B3;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.6);
+}
+
+.string-name {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.92rem;
+    color: var(--gold-bright);
+    width: 18px;
+}
+
+.open-mute-badge {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.92rem;
+    width: 24px;
+    height: 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.status-open {
+    color: #E8D7B7;
+    border: 1.5px solid var(--gold);
+    background-color: rgba(177, 138, 74, 0.22);
+}
+
+.status-muted {
+    color: #D46A5A;
+    border: 1.5px solid #964236;
+    background-color: rgba(122, 40, 29, 0.28);
+}
+
+.status-fretted {
+    opacity: 0.25;
+    color: var(--parchment);
+}
+
+.fret-cell {
+    border-right: 2px solid #9D8B70;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.string-wire {
+    position: absolute;
+    left: 74px;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #C9B799;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+    pointer-events: none;
+    z-index: 3;
+}
+
+.string-gauge-1 { height: 1.2px; background-color: #E2D5BE; }
+.string-gauge-2 { height: 1.6px; background-color: #DCD0B8; }
+.string-gauge-3 { height: 2.1px; background-color: #D1C0A1; }
+.string-gauge-4 { height: 2.7px; background-color: #C4A676; }
+.string-gauge-5 { height: 3.3px; background-color: #BA9862; }
+.string-gauge-6 { height: 4.0px; background-color: #AF8A50; }
+
+.finger-dot {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #E7C888, #B18A4A 75%, #7C5C28);
+    border: 1.5px solid #291c13;
+    color: #211811;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.86rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.75);
+    z-index: 4;
+    animation: dotPop 0.18s ease-out;
+}
+
+@keyframes dotPop {
+    from {transform: sclae(0.65); opacity: 0.4; }
+    to {transform: scale(1); opacity: 1;}
+}
+
+.fretboard-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px dashed rgba(41, 28, 19, 0.3);
+    font-size: 0.92rem;
+    color: var(--ink-muted);
+}
+
+.legend-dot {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: var(--gold);
+    border: 1px solid var(--ink);
+    color: var(--ink);
+    font-style: normal;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.75rem;
+    margin-right: 5px;
+}
+
+.legend-symbol {
+    font-family: var(--font-display);
+    color: var(--ink);
+    margin-right: 4px;
+}
+
+.legend-symbol.muted {
+    color: var(--crimson-seal);
+}
+
+.chord-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 14px;
+    margin-top: 18px;
+}
+
+.detail-box {
+    background-color: var(--parchment-light);
+    border: 1px solid rgba(80, 54, 34, 0.45);
+    padding: 12px 16px;
+}
+
+.detail-full {
+    grid-column: 1/-1;
+}
+
+.detail-box h3 {
+    font-family: var(--font-display);
+    font-size: 0.78rem;
+    letter-spacing: 0.14rem;
+    text-transform: uppercase;
+    color: var(--walnut);
+    margin-bottom: 4px;
+}
+
+.detail-highlight {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+
